@@ -5,6 +5,10 @@
   </picture>
 </p>
 
+Check out my portfolio for more info: [**`personal website`**](https://williamjiang.dev/)  
+
+
+<!-- 
 # Hi, I'm William! 👋
 
 🌟 **`Computer Science & Engineering` Student at `UCLA`**  
@@ -22,7 +26,7 @@
 - 📫 Connect with me on [**`LinkedIn`**](https://linkedin.com/in/williamjiang)  
 
 ✨ Always open to collaboration and exciting ideas. Let’s build something amazing together!
-
+ -->
 
 
 <!--
