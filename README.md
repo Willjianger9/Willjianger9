@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-Check out my portfolio for more info: [**`personal website`**](https://williamjiang.dev/)  
+Check out my [**`portfolio`**](https://williamjiang.dev/) for more info 
 
 
 <!-- 
