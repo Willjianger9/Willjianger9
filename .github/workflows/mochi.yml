@@ -14,5 +14,5 @@ jobs:
       - uses: sohamd22/mochi-github@50eeec2f033252728b271a78f799b10d6996973a # v1
         with:
           name: William Jiang
-          role: CS & Engineering student at UCLA
-          fields: machine learning, computer vision, robotics
+          role: "CSE @ UCLA, building ML models"
+          fields: "Google, PlayStation"
