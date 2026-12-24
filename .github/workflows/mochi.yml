@@ -1,0 +1,18 @@
+name: mochi
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mochi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # Pinned to the reviewed v1 release, since this job can write to the repo
+      - uses: sohamd22/mochi-github@50eeec2f033252728b271a78f799b10d6996973a # v1
+        with:
+          name: William Jiang
+          role: CS & Engineering student at UCLA
+          fields: machine learning, computer vision, robotics
